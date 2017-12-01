@@ -1,3 +1,3 @@
 Welcome to the goplay wiki!
 
-swap gives to strings back
+swap gives two strings back
