@@ -1,9 +1,9 @@
 Welcome to the goplay wiki!
 
-interpreter
-compiler: liest/ übersetzt sourcecode
-imperative Sprachen: bestehen aus Aweisungen/ Befehlen; nur bei imperat. Sprachen sind Variablen beschreibbar.
-deskretive Sprachen: beschreibende Sprachen 
+# interpreter
+# compiler: liest/ übersetzt sourcecode
+# imperative Sprachen: bestehen aus Aweisungen/ Befehlen; nur bei imperat. Sprachen sind Variablen beschreibbar.
+# deskretive Sprachen: beschreibende Sprachen 
 funktionale Sprachen: ähnlich imperative Spr., keine Befehle stattdessen Fuktionen (jedem x-, ein y-Wert, ein od. mehrere Eingabewerte (x), n-dimensionale Fkt., -> ein Ausgabewert
 go=imperative Sprache
 bit=0 od. 1, wahr od. falsch
