@@ -1,6 +1,6 @@
 Welcome to the goplay wiki!
 
-* interpreter
+* interpreter: liest (ohne Speicherung) sofortige Ausführung
 * compiler: liest/ übersetzt sourcecode
 * imperative Sprachen: bestehen aus Aweisungen/ Befehlen; nur bei imperat. Sprachen sind Variablen beschreibbar.
 * deskretive Sprachen: beschreibende Sprachen 
