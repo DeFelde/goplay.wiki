@@ -8,11 +8,11 @@ Welcome to the goplay wiki!
 * mehrere Eingabewerte (x), n-dimensionale Fkt., -> ein Ausgabewert
 * go=imperative Sprache
 * bit=0 od. 1, wahr od. falsch
-* bite=8bit
-* kilobyte=1024bite
+* byte=8bit
+* kilobyte=1024byte
 * Ide: integrated development environment (Werkzeugkasten)
 * package: mehrere files, alle go-files in einem folder
-* file: Daten/ bites mit Namen in einem Verzeichnis/ folder/ Ordner
+* file: Daten/ bytes mit Namen in einem Verzeichnis/ folder/ Ordner
 * package main: wird zu ausführbarem Programm kompiliert, _Jedes Programm besteht aus Paketen. Programme starten in einem Paket namens main_
 * import: files aus anderen packages 
 * Schleifen go: "for" = Endlosschleife 
@@ -24,7 +24,7 @@ Welcome to the goplay wiki!
 * Zahlen: integer-ganze Zahlen= int (32bit); int8; int64
           float-Fließkommazahlen=float32; float64
 * **Speicher**
-* eingeteilt in bites; damit Programm ausgeführt werden kann, muss es von Festplatte auf RAM kopiert werden (Maschienencode liegt kurzfristig auf RAM), Anweisungen in CPU ausgeführt
+* eingeteilt in bytes; damit Programm ausgeführt werden kann, muss es von Festplatte auf RAM kopiert werden (Maschienencode liegt kurzfristig auf RAM), Anweisungen in CPU ausgeführt
 * temporärer Speicher, Hauptspeicher RAM=Random access memory
 * CPU=mini-Speicherregister, CPU schneller als RAM, RAM schneller als Festplatte; Größe der Register in der CPU=64bit
 
